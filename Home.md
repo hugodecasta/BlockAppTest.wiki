@@ -1,1 +1,1 @@
-Welcome to the BlockAppTest wiki!
+Check the [ASM](https://github.com/hugodecasta/BlockAppTest/wiki/ASM) specification
