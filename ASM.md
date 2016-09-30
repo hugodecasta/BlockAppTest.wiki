@@ -125,6 +125,7 @@ cmp r 0 n 255
 jge end
 pin n 6 r 0
 add 0 n 1
+jmp start_for
 
 :end:
 exit
